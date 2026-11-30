@@ -26,7 +26,7 @@
   <a href="https://clarapalacios.netlify.app"><img src="assets/card-portfolio.svg?v=1795612729" width="49%" alt="Portfolio" /></a>
   <a href="https://clarapalacios.netlify.app/#work"><img src="assets/card-med-spa.svg?v=1795612729" width="49%" alt="Looking Good Med Spa website" /></a>
   <a href="https://github.com/clarapalacios025/python-cheat-sheet-widget"><img src="assets/card-cheat-sheet.svg?v=2" width="49%" alt="Python Cheat Sheet Widget for macOS" /></a>
-  <a href="https://github.com/clarapalacios025/dino-team"><img src="assets/card-dino-app.svg?v=2" width="49%" alt="Dino Team: three dino teammates write, review, and test code" /></a>
+  <a href="https://github.com/clarapalacios025/Dino-Office"><img src="assets/card-dino-app.svg?v=2" width="49%" alt="Dino Office: a 3D office simulator prototype" /></a>
   <a href="https://github.com/clarapalacios025/planner"><img src="assets/card-planner.svg?v=2" width="49%" alt="Alia Planner: a SwiftUI iPhone planner" /></a>
   <img src="assets/card-learning.svg?v=1795612729" width="49%" alt="Currently learning: Python, backend, APIs, AI/ML apps, web and game development" />
 </p>
